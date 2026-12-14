@@ -23,7 +23,7 @@ npm run check
 
 ## 自动更新 GitHub 统计
 
-`.github/workflows/update-profile.yml` 每天北京时间约 10:17 运行，也可在 Actions 中手动执行。计划任务可能延迟。
+`.github/workflows/update-profile.yml` 每周一北京时间约 10:17 运行，也可在 Actions 中手动执行。计划任务可能延迟。
 
 只读取公开的贡献图聚合和两个公开项目的元数据，不需要个人访问令牌，也不会克隆或读取私有仓库。只使用内置 `GITHUB_TOKEN` 提交本仓库生成结果。若统计页面结构改变、网络失败或数据校验不通过，任务失败并保留上次结果。
 
